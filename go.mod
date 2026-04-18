@@ -18,7 +18,6 @@ require (
 	github.com/spf13/cobra v1.8.1
 	golang.org/x/exp v0.0.0-20231219180239-dc181d75b848
 	golang.org/x/sys v0.36.0
-	golang.org/x/term v0.35.0
 )
 
 require (
